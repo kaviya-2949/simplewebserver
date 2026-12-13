@@ -1,5 +1,5 @@
 # EX01 Developing a Simple Webserver
-## Date:06/11/2026
+## Date:01/10/2026
 
 ## AIM:
 To develop a simple webserver to serve html pages and display the Device Specifications of your Laptop.
