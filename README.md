@@ -100,7 +100,7 @@ httpd.serve_forever()
 
 ## OUTPUT:
 
-<img width="1920" height="1080" alt="Screenshot 2026-10-23 110531" src="https://github.com/user-attachments/assets/86d18025-6c08-4704-b8af-db29e6e99953" />
+<img width="1600" height="687" alt="WhatsApp Image 2026-12-13 at 12 35 40 PM" src="https://github.com/user-attachments/assets/e0e25936-03a5-46f7-bd4f-71e9a94d6a24" />
 
 <img width="1913" height="1080" alt="Screenshot 2026-10-23 110607" src="https://github.com/user-attachments/assets/4d68b3cd-b305-4c6a-91e7-28a79c55b95d" />
 
